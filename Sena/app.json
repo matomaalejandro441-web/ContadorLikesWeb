@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "aplicacionClics",
-    "slug": "aplicacionClics",
+    "name": "Sena",
+    "slug": "Sena",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "aplicacionclics",
+    "scheme": "sena",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon"
